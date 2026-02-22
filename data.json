@@ -1,0 +1,254 @@
+{
+  "Brooklyn": {
+    "ip": "192.212.174.101",
+    "location": "Brooklyn, NY 10001",
+    "timezone": "UTC -05:00",
+    "isp": "SpaceX Starlink"
+  },
+  "London": {
+    "ip": "51.140.0.1",
+    "location": "London, UK",
+    "timezone": "UTC +00:00",
+    "isp": "BT Group"
+  },
+  "Tokyo": {
+    "ip": "103.21.244.0",
+    "location": "Tokyo, JP",
+    "timezone": "UTC +09:00",
+    "isp": "NTT Communications"
+  },
+  "New York": {
+    "ip": "172.16.254.1",
+    "location": "New York, NY 10007",
+    "timezone": "UTC -05:00",
+    "isp": "Verizon"
+  },
+  "Los Angeles": {
+    "ip": "192.0.2.1",
+    "location": "Los Angeles, CA 90001",
+    "timezone": "UTC -08:00",
+    "isp": "AT&T"
+  },
+  "Paris": {
+    "ip": "88.160.1.1",
+    "location": "Paris, FR 75000",
+    "timezone": "UTC +01:00",
+    "isp": "Orange"
+  },
+  "Berlin": {
+    "ip": "91.198.174.192",
+    "location": "Berlin, DE 10115",
+    "timezone": "UTC +01:00",
+    "isp": "Deutsche Telekom"
+  },
+  "Moscow": {
+    "ip": "5.255.255.5",
+    "location": "Moscow, RU 101000",
+    "timezone": "UTC +03:00",
+    "isp": "Rostelecom"
+  },
+  "Dubai": {
+    "ip": "94.200.1.1",
+    "location": "Dubai, AE",
+    "timezone": "UTC +04:00",
+    "isp": "Etisalat"
+  },
+  "Beijing": {
+    "ip": "36.110.0.1",
+    "location": "Beijing, CN",
+    "timezone": "UTC +08:00",
+    "isp": "China Telecom"
+  },
+  "Seoul": {
+    "ip": "1.201.0.1",
+    "location": "Seoul, KR",
+    "timezone": "UTC +09:00",
+    "isp": "KT Corporation"
+  },
+  "Istanbul": {
+    "ip": "95.0.0.1",
+    "location": "Istanbul, TR",
+    "timezone": "UTC +03:00",
+    "isp": "Turk Telekom"
+  },
+  "Almaty": {
+    "ip": "185.98.6.1",
+    "location": "Almaty, KZ",
+    "timezone": "UTC +06:00",
+    "isp": "Kazakhtelecom"
+  },
+  "Astana": {
+    "ip": "178.88.0.1",
+    "location": "Astana, KZ",
+    "timezone": "UTC +06:00",
+    "isp": "Kazakhtelecom"
+  },
+  "Tashkent": {
+    "ip": "213.230.80.1",
+    "location": "Tashkent, UZ",
+    "timezone": "UTC +05:00",
+    "isp": "Uztelecom"
+  },
+  "Sydney": {
+    "ip": "203.0.113.1",
+    "location": "Sydney, AU 2000",
+    "timezone": "UTC +10:00",
+    "isp": "Telstra"
+  },
+  "Toronto": {
+    "ip": "99.79.0.1",
+    "location": "Toronto, CA M5H 2N2",
+    "timezone": "UTC -05:00",
+    "isp": "Rogers Communications"
+  },
+  "Madrid": {
+    "ip": "81.45.16.1",
+    "location": "Madrid, ES 28001",
+    "timezone": "UTC +01:00",
+    "isp": "Telefonica"
+  },
+  "Rome": {
+    "ip": "93.45.12.1",
+    "location": "Rome, IT 00100",
+    "timezone": "UTC +01:00",
+    "isp": "TIM"
+  },
+  "Singapore": {
+    "ip": "118.189.0.1",
+    "location": "Singapore, SG 018989",
+    "timezone": "UTC +08:00",
+    "isp": "Singtel"
+  },
+  "Hong Kong": {
+    "ip": "203.186.0.1",
+    "location": "Hong Kong, HK",
+    "timezone": "UTC +08:00",
+    "isp": "HKT"
+  },
+  "Bangkok": {
+    "ip": "49.231.0.1",
+    "location": "Bangkok, TH 10200",
+    "timezone": "UTC +07:00",
+    "isp": "AIS"
+  },
+  "Delhi": {
+    "ip": "49.32.0.1",
+    "location": "Delhi, IN 110001",
+    "timezone": "UTC +05:30",
+    "isp": "Airtel"
+  },
+  "Cairo": {
+    "ip": "41.33.0.1",
+    "location": "Cairo, EG 11511",
+    "timezone": "UTC +02:00",
+    "isp": "TE Data"
+  },
+  "São Paulo": {
+    "ip": "177.0.0.1",
+    "location": "São Paulo, BR 01000-000",
+    "timezone": "UTC -03:00",
+    "isp": "Vivo"
+  },
+  "Mexico ": {
+    "ip": "189.0.0.1",
+    "location": "Mexico City, MX 01000",
+    "timezone": "UTC -06:00",
+    "isp": "Telmex"
+  },
+  "Johannesburg": {
+    "ip": "105.0.0.1",
+    "location": "Johannesburg, ZA 2000",
+    "timezone": "UTC +02:00",
+    "isp": "MTN"
+  },
+  "Barcelona": {
+    "ip": "85.192.0.1",
+    "location": "Barcelona, ES 08001",
+    "timezone": "UTC +01:00",
+    "isp": "Vodafone Spain"
+  },
+  "Amsterdam": {
+    "ip": "145.0.0.1",
+    "location": "Amsterdam, NL 1012",
+    "timezone": "UTC +01:00",
+    "isp": "KPN"
+  },
+  "Vienna": {
+    "ip": "77.119.0.1",
+    "location": "Vienna, AT 1010",
+    "timezone": "UTC +01:00",
+    "isp": "A1 Telekom"
+  },
+  "Zurich": {
+    "ip": "62.2.0.1",
+    "location": "Zurich, CH 8001",
+    "timezone": "UTC +01:00",
+    "isp": "Swisscom"
+  },
+  "Stockholm": {
+    "ip": "90.224.0.1",
+    "location": "Stockholm, SE 11120",
+    "timezone": "UTC +01:00",
+    "isp": "Telia"
+  },
+  "Helsinki": {
+    "ip": "91.154.0.1",
+    "location": "Helsinki, FI 00100",
+    "timezone": "UTC +02:00",
+    "isp": "Elisa"
+  },
+  "Oslo": {
+    "ip": "84.49.0.1",
+    "location": "Oslo, NO 0150",
+    "timezone": "UTC +01:00",
+    "isp": "Telenor"
+  },
+  "Prague": {
+    "ip": "89.102.0.1",
+    "location": "Prague, CZ 11000",
+    "timezone": "UTC +01:00",
+    "isp": "O2 Czech Republic"
+  },
+  "Warsaw": {
+    "ip": "83.25.0.1",
+    "location": "Warsaw, PL 00-001",
+    "timezone": "UTC +01:00",
+    "isp": "Orange Polska"
+  },
+  "Budapest": {
+    "ip": "84.2.0.1",
+    "location": "Budapest, HU 1051",
+    "timezone": "UTC +01:00",
+    "isp": "Magyar Telekom"
+  },
+  "Kuala Lumpur": {
+    "ip": "175.136.0.1",
+    "location": "Kuala Lumpur, MY 50000",
+    "timezone": "UTC +08:00",
+    "isp": "Maxis"
+  },
+  "Manila": {
+    "ip": "112.198.0.1",
+    "location": "Manila, PH 1000",
+    "timezone": "UTC +08:00",
+    "isp": "PLDT"
+  },
+  "Jakarta": {
+    "ip": "36.89.0.1",
+    "location": "Jakarta, ID 10110",
+    "timezone": "UTC +07:00",
+    "isp": "Telkom Indonesia"
+  },
+  "Lagos": {
+    "ip": "102.89.0.1",
+    "location": "Lagos, NG 100001",
+    "timezone": "UTC +01:00",
+    "isp": "Globacom"
+  },
+  "Buenos Aires": {
+    "ip": "181.0.0.1",
+    "location": "Buenos Aires, AR C1000",
+    "timezone": "UTC -03:00",
+    "isp": "Telecom Argentina"
+  }
+}

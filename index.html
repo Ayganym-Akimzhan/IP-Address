@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | IP Address Tracker</title>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body class="relative">
+    <img class="w-full" src="images/pattern-bg-desktop.png" />
+    <div
+      class="info absolute z-2 top-10 left-100 flex flex-col gap-10 justify-center items-center"
+    >
+      <h1 class="text-white text-[35px] font-bold">IP Address Tracker</h1>
+      <div class="search flex">
+        <input
+          class="bg-white w-150 h-15 p-3 rounded-l-[10px]"
+          type="text"
+          placeholder="Search for any IP adress or domain"
+        />
+        <button
+          class="bg-black w-15 h-15 p-3 flex justify-center items-center rounded-r-[10px] hover:bg-zinc-700"
+        >
+          <img src="images/icon-arrow.svg" />
+        </button>
+      </div>
+    </div>
+
+    <img class="w-full" src="images/GoogleMapTA.webp" />
+    <img class="absolute bottom-150 left-180" src="images/icon-location.svg" />
+
+    <script>
+      const input = document.querySelector("input");
+      const button = document.querySelector("button");
+      const body = document.querySelector("body");
+
+      const URL = "./data.json";
+
+      async function addAddress() {
+        const promise = await fetch(URL);
+        const data = await promise.json();
+
+        console.log(data);
+
+        button.addEventListener("click", function () {
+          const value = data[input.value];
+          const result = document.createElement("div");
+          result.innerHTML = ` <div
+      class="result absolute z-2 top-60 left-50 flex gap-5 bg-white w-270 h-40 rounded-[15px] p-10"
+    >
+      <div class="add border-r pr-18 border-gray-300">
+        <p>IP Address</p>
+        <h2 class="ip font-bold text-[25px]">${value.ip}</h2>
+      </div>
+      <div class="add border-r pr-18 pl-5 border-gray-300">
+        <p>Location</p>
+        <h2 class="location font-bold text-[25px]">${value.location}</h2>
+      </div>
+      <div class="add border-r pr-18 pl-5 border-gray-300">
+        <p>Time zones</p>
+        <h2 class="time font-bold text-[25px]">${value.timezone}</h2>
+      </div>
+      <div class="add">
+        <p>ISP</p>
+        <h2 class="isp font-bold text-[25px]">${value.isp}</h2>
+      </div>
+    </div>`;
+          body.appendChild(result);
+        });
+      }
+      addAddress();
+    </script>
+  </body>
+</html>
